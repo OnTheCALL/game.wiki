@@ -15,7 +15,8 @@
 |S|✅|Allez vers le bas|
 |D|✅|Aller à Droite|
 |Shift droit + gauche|✅|Marcher au lieu de courir|
-|E|🚫|Interagir|
+|E|🚧|Interagir|
+|C|✅|Poser / retirer un cône|
 |A|🚫|Ramasser / poser|
 |Clic gauche|🚫|Utiliser 1|
 |Clic droit|🚫|Utiliser 2|
