@@ -14,6 +14,7 @@
 |Q|✅|Allez à Gauche|
 |S|✅|Allez vers le bas|
 |D|✅|Aller à Droite|
+|Espace|✅|Monter / Descendre du véhicule|
 |Shift droit + gauche|✅|Marcher au lieu de courir|
 |E|🚧|Interagir|
 |C|✅|Poser / retirer un cône|
