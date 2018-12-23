@@ -18,6 +18,7 @@
 |Espace|✅|Monter / Descendre du véhicule|
 |Shift droit + gauche|✅|Marcher au lieu de courir|
 |E|✅|Interagir|
+|Touche retour|✅|fermer le menu|
 |C|✅|Poser / retirer un cône|
 |1 *(vhc)*|✅|Code 1 : pas de gyrophare ni sirène|
 |2 *(vhc)*|✅|Code 2 : gyrophare sans sirène|
